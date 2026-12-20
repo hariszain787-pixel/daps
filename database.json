@@ -1,0 +1,18 @@
+{
+  "botConfig": {
+    "ownerId": 6287892741138,
+    "resellers": []
+  },
+  "users": {
+    "panness": {
+      "username": "panness",
+      "password": "123",
+      "status": "Owner",
+      "activeUntil": "9999-12-31",
+      "limit": 10000,
+      "whatsappSenders": []
+    }
+  },
+  "history": {},
+  "chats": []
+}
